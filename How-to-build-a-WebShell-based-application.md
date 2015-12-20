@@ -43,7 +43,7 @@ Then configure the app in `WebShell/ViewController`:
     ]
 ```
 
-To know what each option means, see [Configurations]()
+To know what each option means, see [Configurations](https://github.com/djyde/WebShell/wiki/Configurations)
 
 #### STEP 4
 
