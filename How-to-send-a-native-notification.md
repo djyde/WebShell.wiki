@@ -1,0 +1,1 @@
+WebShell support standard [HTML5 Notification API](https://developer.mozilla.org/en-US/docs/Web/API/notification). You could use `Notification(message, options)` to send a native notification in JavaScript.
