@@ -8,4 +8,5 @@ useDocumentTitle | `Bool` | true | When it set to `true`, the window title is eq
 launchingText | `String` | "Launching..." | The contents which will be shown on the first loading screen
 initialWindowHeight | `Int` | 640 | The initial window height
 initialWindowWidth | `Int` | 1000 | The initial window Width
-showLoadingBar | `Bool` | true | Set `true` to display a loading spinner on the left-top of window.
+showLoadingBar | `Bool` | true | Set `true` to display a loading spinner on the left-top of window
+openInNewScreen | `Bool` | false | Set `true` to open link in default browser
