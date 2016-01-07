@@ -10,3 +10,5 @@ initialWindowHeight | `Int` | 640 | The initial window height
 initialWindowWidth | `Int` | 1000 | The initial window Width
 showLoadingBar | `Bool` | true | Set `true` to display a loading spinner on the left-top of window
 openInNewScreen | `Bool` | false | Set `true` to open link in default browser
+consoleSupport | `Bool` | false | Enable `console.log`
+debugMode | `Bool` | false | whether run app in debug mode
