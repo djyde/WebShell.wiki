@@ -22,10 +22,10 @@ Open `WebShell.xcodeproj`. Rename project name to your `APP_NAME` and click `ent
 
 ![image](https://cloud.githubusercontent.com/assets/914329/11918197/4581852c-a762-11e5-8cc9-036019f6e4ce.png)
 
-Then configure the app in `WebShell/ViewController`:
+Then configure the app in `Settings.swift`:
 
 ```swift
-    let SETTINGS: [String: Any]  = [
+    let Settings: [String: Any]  = [
         
         "url": "http://baidu.com",
         
