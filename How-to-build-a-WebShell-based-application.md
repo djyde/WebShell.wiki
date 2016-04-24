@@ -27,7 +27,7 @@ Then configure the app in `Settings.swift`:
 ```swift
     let Settings: [String: Any]  = [
         
-        "url": "http://baidu.com",
+        "url": "http://djyde.github.io/WebShell/WebShell/",
         
         "title": "WebShell",
         "useDocumentTitle": true,
